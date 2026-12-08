@@ -60,6 +60,8 @@ This project focuses on understanding the factors that influence automobile fuel
 
 **SQL Google Colab:** https://colab.research.google.com/drive/1zt_z1Xsy47dGVZzLP9UZqWsSHIusADYN
 
+**Kaggle Link:** https://www.kaggle.com/code/nehavishwakarma18/automobile-fuel-economy-analysis-using-pythonn
+
 ## Dataset Source
 
 https://ggplot2.tidyverse.org/reference/mpg.html
